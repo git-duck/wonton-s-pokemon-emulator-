@@ -15,6 +15,7 @@ Next just take a screenshot and make an issue in this repository stating you fou
 
 HOWEVER! If it is a network error please state so as if you are on a restricted device it might be a network restriction and we can help with that. 
 
+Note: for some reason there is a way to run HTML files in OneNote? That just completely makes the new tab thing useless.
 
 Credits: 
 @git-duck (myself, I also go by wonton_stew or wonton in case that causes some confusion)
